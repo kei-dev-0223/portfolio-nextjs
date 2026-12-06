@@ -47,7 +47,7 @@ export default function Components() {
           ]}
         />
         <Text className="u-mt-24" variant="note">
-          画面右上のテーマ切り替えと、ブラウザ幅の変更を併せてご確認ください。
+          画面右下（SP幅ではメニュー内）のテーマ切り替えと、ブラウザ幅の変更を併せてご確認ください。
         </Text>
       </div>
 
@@ -386,7 +386,7 @@ export default function Components() {
         />
         <Text className="u-mt-24">
           画像・カテゴリ・タイトル・本文・ラベルをまとめた一覧項目です。<br />
-          linkを渡すと全体がaタグになり、渡さなければdivのままです。
+          hrefを渡すと全体がaタグになり、別タブで開きます。渡さなければdivのままです。
         </Text>
         <div className={clsx(styles["preview"],"u-mt-24")}>
           <div className="u-d-flex u-fd-column u-gap-40">
