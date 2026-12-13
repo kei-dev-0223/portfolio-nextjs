@@ -11,6 +11,7 @@ import Button from "@/components/ui/Button/Button";
 import Table from "@/components/ui/Table/Table";
 import Tab from "@/components/ui/Tab/Tab";
 import Accordion from "@/components/ui/Accordion/Accordion";
+import Modal from "@/components/ui/Modal/Modal";
 import Card from "@/components/ui/Card/Card";
 import Timeline from "@/components/ui/Timeline/Timeline";
 
@@ -373,6 +374,31 @@ export default function Components() {
         {`<Accordion
           head="見出し"
           body={<Text>開いた時に表示される本文</Text>}
+        />`}
+        </CodeBlock>
+      </section>
+
+      <section className="u-mt-68-sp u-mt-88-pc">
+        <Heading
+          title="MODAL"
+          lead="モーダル"
+          id="modal"
+        />
+        <Text className="u-mt-24">
+          triggerを押すと、contentを画面前面に表示する部品です。本体はbody直下に出力されます。<br />背景クリック・閉じるボタン・Escキーで閉じます。
+        </Text>
+        <div className={clsx(styles["preview"],"u-mt-24")}>
+          <Text>
+            詳しい手順は<Modal
+              trigger="こちら"
+              content={<Text>モーダルの中に表示される本文です。</Text>}
+            />をご確認ください。
+          </Text>
+        </div>
+        <CodeBlock className="u-mt-24">
+        {`<Modal
+          trigger="開くボタンの文言"
+          content={<Text>モーダルに表示される本文</Text>}
         />`}
         </CodeBlock>
       </section>
