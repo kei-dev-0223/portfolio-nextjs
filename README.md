@@ -173,11 +173,17 @@ components/layout/Header/ThemeSwitcher/  Header.tsx のみが使う
 
 ### パーツの共通仕様
 
-全 11 パーツが次を満たします。
+すべてのパーツが次を満たします。
 
 1. `className` と `id` を受け取れる
 2. 外側の `margin` を持たない
 3. 見た目の違いは `variant` で吸収し、振る舞いが違う場合は別パーツに分ける
+
+---
+
+## 開発ルール
+
+ブランチ・コミット・PR の運用と、コードの書き方は [CONTRIBUTING.md](CONTRIBUTING.md) にまとめています。
 
 ---
 
