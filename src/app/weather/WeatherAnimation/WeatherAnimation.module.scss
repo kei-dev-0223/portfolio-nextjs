@@ -8,22 +8,22 @@ viewBox を JS（window.innerWidth）で切り替えると、静的HTMLの初回
 ============================================================================== */
 
 .weather-animation {
-    position: relative;
-    height: 100%;
-    &__scene {
-        transform: translate(50px, -10px);
+  position: relative;
+  height: 100%;
+  &__scene {
+    transform: translate(50px, -10px);
 
-        @include mixins.pc {
-            transform: none;
-        }
+    @include mixins.pc {
+      transform: none;
     }
-    &__sky {
-        y: -150px;
-        height: 290px;
+  }
+  &__sky {
+    y: -150px;
+    height: 290px;
 
-        @include mixins.pc {
-            y: -200px;
-            height: 500px;
-        }
+    @include mixins.pc {
+      y: -200px;
+      height: 500px;
     }
+  }
 }

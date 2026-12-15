@@ -1,82 +1,82 @@
 @use "@/styles/mixins" as mixins;
 
 .modal-trigger {
-    display: inline;
-    padding: 0;
-    background-color: transparent;
-    border: none;
-    font: inherit;
-    color: var(--color-text-accent);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-    cursor: pointer;
-    transition: opacity var(--duration-hover) var(--ease-hover);
-    @include mixins.pc {
-        &:hover {
-            opacity: var(--opacity-hover);
-        }
+  display: inline;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  font: inherit;
+  color: var(--color-text-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  transition: opacity var(--duration-hover) var(--ease-hover);
+  @include mixins.pc {
+    &:hover {
+      opacity: var(--opacity-hover);
     }
+  }
 }
 
 .modal {
-    visibility: hidden;
-    transition: visibility 0s linear 0.3s;
-    &__overlay {
-        position: fixed;
-        inset: 0;
-        z-index: var(--z-modal-overlay);
-        background-color: color-mix(in srgb, var(--color-bg), transparent 20%);
-        backdrop-filter: blur(4px);
-        opacity: 0;
-        transition: opacity 0.3s ease;
-    }
-    &__content {
-        position: fixed;
-        top: 50%;
-        left: 50%;
-        z-index: var(--z-modal-body);
-        width: calc(100% - 40px);
-        max-width: 600px;
-        max-height: calc(100% - 80px);
-        overflow-y: auto;
-        padding: 56px 20px 32px;
-        background-color: var(--color-bg);
-        border: 1px solid color-mix(in srgb, var(--color-border), transparent 74%);
-        border-radius: 4px;
-        opacity: 0;
-        transform: translate(-50%, calc(-50% + 16px));
-        transition: opacity 0.3s ease, transform 0.3s ease;
-        &-close {
-            position: absolute;
-            top: 16px;
-            right: 16px;
-            padding: 0;
-            background-color: transparent;
-            border: none;
-            font-family: inherit;
-            font-size: var(--fs-xs);
-            letter-spacing: 0.1em;
-            color: var(--color-text-muted);
-            cursor: pointer;
-            transition: opacity var(--duration-hover) var(--ease-hover);
-            @include mixins.pc {
-                top: 20px;
-                right: 24px;
-                &:hover {
-                    opacity: var(--opacity-hover);
-                }
-            }
+  visibility: hidden;
+  transition: visibility 0s linear 0.3s;
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-modal-overlay);
+    background-color: color-mix(in srgb, var(--color-bg), transparent 20%);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  &__content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: var(--z-modal-body);
+    width: calc(100% - 40px);
+    max-width: 600px;
+    max-height: calc(100% - 80px);
+    overflow-y: auto;
+    padding: 56px 20px 32px;
+    background-color: var(--color-bg);
+    border: 1px solid color-mix(in srgb, var(--color-border), transparent 74%);
+    border-radius: 4px;
+    opacity: 0;
+    transform: translate(-50%, calc(-50% + 16px));
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    &-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      padding: 0;
+      background-color: transparent;
+      border: none;
+      font-family: inherit;
+      font-size: var(--fs-xs);
+      letter-spacing: 0.1em;
+      color: var(--color-text-muted);
+      cursor: pointer;
+      transition: opacity var(--duration-hover) var(--ease-hover);
+      @include mixins.pc {
+        top: 20px;
+        right: 24px;
+        &:hover {
+          opacity: var(--opacity-hover);
         }
+      }
     }
-    &--active {
-        visibility: visible;
-        transition-delay: 0s;
-        .modal__overlay,
-        .modal__content {
-            opacity: 1;
-        }
-        .modal__content {
-            transform: translate(-50%, -50%);
-        }
+  }
+  &--active {
+    visibility: visible;
+    transition-delay: 0s;
+    .modal__overlay,
+    .modal__content {
+      opacity: 1;
     }
+    .modal__content {
+      transform: translate(-50%, -50%);
+    }
+  }
 }
