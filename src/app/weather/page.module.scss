@@ -30,7 +30,7 @@
       border-radius: 4px 0 0 4px;
       @include mixins.pc {
         width: 240px;
-    }
+      }
       &::placeholder {
         color: rgba(255, 255, 255, 0.6);
         letter-spacing: 0.15em;
@@ -257,25 +257,25 @@
     pointer-events: none;
     aspect-ratio: inherit;
     &-in{
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      &:after{
+        content: "";
         position: absolute;
-        top: 0;
+        bottom: 0;
         left: 0;
         right: 0;
-        bottom: 0;
-        &:after{
-          content: "";
-          position: absolute;
-          bottom: 0;
-          left: 0;
-          right: 0;
-          background-color: #1a1c20;
-          height: 360px;
-          transform: translate(0,90%);
-          z-index: 1;
-          @include mixins.pc {
-            height: 260px;
-          }
+        background-color: #1a1c20;
+        height: 360px;
+        transform: translate(0,90%);
+        z-index: 1;
+        @include mixins.pc {
+          height: 260px;
         }
+      }
     }
     svg {
       width: 100%;
@@ -320,11 +320,11 @@
   }
 
   &--searched {
-      .weather__animate-img{
-        transform: translate(0,-100px);
-      }
-      .weather__animate-img-in:before{
-        transform: translate(0);
-      }
+    .weather__animate-img{
+      transform: translate(0,-100px);
+    }
+    .weather__animate-img-in:before{
+      transform: translate(0);
+    }
   }
 }

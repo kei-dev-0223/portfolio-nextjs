@@ -205,6 +205,6 @@ components/layout/Header/ThemeSwitcher/  Header.tsx のみが使う
 
 ## 既知の課題
 
-- ESLint / Prettier 未導入。SCSS のインデントが 2 / 4 スペースで混在している（導入時に一括整形する方針）
+- ESLint / Prettier 未導入
 - 自動テストなし。導入するなら weatherApi.ts の型ガードから
 - `key={index}` を使っている箇所がある（並び替えのない静的データのみ。週間予報など可変の箇所は `key={date}` を使用）
