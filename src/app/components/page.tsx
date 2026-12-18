@@ -389,16 +389,30 @@ export default function Components() {
         </Text>
         <div className={clsx(styles["preview"],"u-mt-24")}>
           <Text>
-            詳しい手順は<Modal
+            詳しい手順は
+            <Modal
               trigger="こちら"
-              content={<Text>モーダルの中に表示される本文です。</Text>}
+              content={
+                <>
+                  <Text>モーダルの中に表示される本文です。</Text>
+                  <div className="u-d-flex u-flex-wrap u-ai-center u-gap-16 u-mt-20">
+                    <Button>ダミーのボタン1</Button>
+                    <Button variant="secondary">ダミーのボタン2</Button>
+                  </div>
+                </>
+              }
             />をご確認ください。
           </Text>
         </div>
         <CodeBlock className="u-mt-24">
         {`<Modal
           trigger="開くボタンの文言"
-          content={<Text>モーダルに表示される本文</Text>}
+          content={
+            <>
+              <Text>モーダルに表示される本文</Text>
+              <Button>ボタン</Button>
+            </>
+          }
         />`}
         </CodeBlock>
       </section>
