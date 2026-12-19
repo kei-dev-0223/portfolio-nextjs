@@ -96,7 +96,7 @@ function Modal({trigger,content,className,id} : ModalProps){
         <div className={clsx(styles["modal"],isOpen === true ? styles["modal--active"] : "")}>
           <div className={styles["modal__overlay"]} onClick={() => setIsOpen(false)}></div>
           <div ref={contentRef} role="dialog" aria-modal="true" className={styles["modal__content"]}>
-            <button ref={closeRef} type="button" className={styles["modal__content-close"]} onClick={() => setIsOpen(false)}>閉じる</button>
+            <button ref={closeRef} type="button" className={styles["modal__content-close"]} onClick={() => setIsOpen(false)}><span className="u-sr-only">閉じる</span></button>
             <div className={styles["modal__content-in"]}>{content}</div>
           </div>
         </div>
