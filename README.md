@@ -1,6 +1,6 @@
-# React_Test_Site
+# portfolio-nextjs
 
-React / Next.js の学習を目的としたテストサイトです。
+React / Next.js + TypeScript で作ったポートフォリオサイトです。
 検索エンジンにインデックスされないよう `robots: { index: false }` を設定しています。
 
 ライセンスは設定していないため著作権は作者に留保されます（第三者への再配布・転載は想定していません）。

@@ -15,7 +15,7 @@ function Footer() {
   return (
     <footer className={clsx(styles["footer"],isHome && styles["footer--home"],isWeather && styles["footer--weather"])}>
       <div className={styles["footer__container"]}>
-        <p className={styles["footer__copyright"]}>React Test Site</p>
+        <p className={styles["footer__copyright"]}>KEI Portfolio Site</p>
       </div>
     </footer>
   );

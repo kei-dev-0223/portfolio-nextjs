@@ -7,7 +7,7 @@ import layout from "@/styles/layout.module.scss";
 export default function Home() {
   return (
     <main className={layout["container-top"]}>
-      <Hero title={"REACT"} subTitle={"TEST"} accentText={"SITE"} />
+      <Hero title={"KEI"} subTitle={"PORTFOLIO"} accentText={"SITE"} />
     </main>
   );
 }
