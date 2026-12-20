@@ -89,7 +89,7 @@
   --z-page-transition-residue: 990;  /* 画面遷移演出 PageTransition の残像ノイズ（背面） */
   --z-page-transition: 1000;  /* 画面遷移演出 PageTransition のディゾルブ（前面） */
   --z-header: 2000;  /* ヘッダー。ページ遷移中も見えるよう、遷移アニメーションより前面に */
-  --z-modal-overlay: 3000; /*　モーダル関連　*/
-  --z-modal-body: 3010; /*　モーダル関連　*/
+  --z-modal-overlay: 3000;  /* モーダルの背景（オーバーレイ） */
+  --z-modal-body: 3010;  /* モーダル本体。オーバーレイより前面に */
   --z-toast: 9000;  /* オーバーレイを持たない通知類 */
 }
