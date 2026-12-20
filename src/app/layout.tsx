@@ -19,8 +19,8 @@ const notoSansJP = Noto_Sans_JP({
 });
 
 export const metadata: Metadata = {
-  title: "React Test Site",
-  description: "React / Next.js の学習を目的としたテストサイトです。掲載しているテキストはすべてダミーであり、実在の企業・団体とは一切関係ありません。",
+  title: "KEI Portfolio Site",
+  description: "React / Next.js + TypeScript で作ったポートフォリオサイトです。",
   robots: { index: false, follow: false }, // 検索エンジンにインデックスさせない
 };
 

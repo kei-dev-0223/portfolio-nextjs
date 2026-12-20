@@ -55,7 +55,7 @@ function Header(){
     <header className={clsx(styles["header"],{[styles["is-top-page"]]: isTopPage})}>
         <div className={styles["header__container"]}>
           <div className={styles["header__container-in"]}>
-            <div className={styles["header__site-name"]}><Link onClick={closeAllMenu} href="/">REACT TEST<span className={styles["header__site-name-cursor"]}>_</span>SITE</Link></div>
+            <div className={styles["header__site-name"]}><Link onClick={closeAllMenu} href="/">KEI PORTFOLIO<span className={styles["header__site-name-cursor"]}>_</span>SITE</Link></div>
             <div className={clsx(styles["header__nav"], { [styles["is-active"]]: isHamOpen })}>
 
               <div className={clsx(styles["header__nav-item"], styles["header__nav-item--sp-only"])}><Link className={styles["header__nav-link"]} onClick={closeAllMenu} href="/">Home</Link></div>
