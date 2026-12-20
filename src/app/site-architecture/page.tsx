@@ -307,8 +307,8 @@ export default function SiteArchitecture() {
         --z-page-transition-residue:  990;   /* ページ遷移演出の残像（演出本体の背面） */
         --z-page-transition:         1000;   /* ページ遷移演出 */
         --z-header:                  2000;   /* ヘッダー */
-        --z-modal-overlay:           3000;   /* モーダルの背景（将来用） */
-        --z-modal-body:              3010;   /* モーダル本体（将来用） */
+        --z-modal-overlay:           3000;   /* モーダルの背景 */
+        --z-modal-body:              3010;   /* モーダル本体 */
         --z-toast:                   9000;   /* 通知（将来用） */`}
         </CodeBlock>
         <Text className="u-mt-24">
