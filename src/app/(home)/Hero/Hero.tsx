@@ -71,7 +71,7 @@ export default function Hero({ title,subTitle,accentText }: HeroProps) {
               scale: { duration: 10 + i * 2, repeat: Infinity, ease: "easeInOut" },
             }}
             style={{
-              border: `${0.6 - i * 0.05}px solid rgba(0,0,0,0.1)`,
+              borderWidth: `${0.6 - i * 0.05}px`,
               borderRadius:
                 i % 2 === 0
                   ? "48% 52% 46% 54% / 54% 46% 52% 48%"

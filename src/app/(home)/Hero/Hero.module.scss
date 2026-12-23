@@ -11,6 +11,13 @@
   position: fixed;
   top: 0;
   left: 0;
+  @include mixins.sp {
+    mask-image: linear-gradient(to top, transparent 224px, #000 256px);
+  }
+  //横向きスマホ対策
+  @media (max-height: 539.98px) {
+    mask-image: none;
+  }
   &__in {
     position: relative;
     width: 100vw;
@@ -25,6 +32,8 @@
   &__circle {
     position: absolute;
     inset: 0;
+    border-style: solid;
+    border-color: color-mix(in srgb, var(--color-border), transparent 90%);
     will-change: transform;
     pointer-events: none;
   }

@@ -1,0 +1,141 @@
+@use "@/styles/mixins" as mixins;
+
+@mixin link-active {
+  .top-links__list-link-head,
+  .top-links__list-link-body {
+    color: var(--color-text-accent);
+  }
+  .top-links__list-link-head::after {
+    opacity: 1;
+    transform: translate(3px, -0.15em) rotate(45deg);
+  }
+  &::after {
+    width: 48px;
+    background-color: var(--color-icon-accent);
+  }
+}
+
+.top-links {
+  position: fixed;
+  left: 24px;
+  bottom: 48px;
+  @include mixins.pc {
+    left: 40px;
+    bottom: 24px;
+  }
+  //横向きスマホ対策
+  @media (max-height: 539.98px) {
+    display: none;
+  }
+  &__list {
+    counter-reset: top-links;
+    display: flex;
+    flex-direction: column;
+    @include mixins.pc {
+      row-gap: 8px;
+    }
+  }
+  &__list-item {
+    counter-increment: top-links;
+    animation: top-links-in 1s ease-out var(--delay) both;
+    @for $i from 1 through 4 {
+      &:nth-child(#{$i}) {
+        --delay: #{2 + $i * 0.15}s;
+      }
+    }
+  }
+  &__list-link {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-areas:
+      "num line head"
+      "num line body";
+    justify-content: start;
+    align-items: center;
+    align-content: center;
+    column-gap: 12px;
+    min-height: 44px;//押しやすさのため確保
+    font-weight: 200;
+    &::before {
+      grid-area: num;
+      content: counter(top-links, decimal-leading-zero);
+      font-size: var(--fs-xxs);
+      letter-spacing: 0.1em;
+      color: color-mix(in srgb, var(--color-text), transparent 35%);
+      @include mixins.pc {
+        font-size: var(--fs-xs);
+      }
+    }
+    &::after {
+      grid-area: line;
+      content: "";
+      width: 24px;
+      height: 1px;
+      background-color: var(--color-border-muted);
+      transform-origin: left;
+      animation: top-links-line 0.6s ease-out calc(var(--delay) + 0.3s) both;
+      transition: width var(--duration-hover) var(--ease-hover), background-color var(--duration-hover) var(--ease-hover);
+    }
+    &:active,
+    &:focus-visible {
+      @include link-active;
+    }
+    @include mixins.pc {
+      &:hover {
+        @include link-active;
+      }
+    }
+  }
+  &__list-link-head {
+    grid-area: head;
+    font-size: var(--fs-xs);
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    transition: color var(--duration-hover) var(--ease-hover);
+    @include mixins.pc {
+      font-size: var(--fs-sm);
+    }
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      margin-left: 6px;
+      border-top: 1px solid currentColor;
+      border-right: 1px solid currentColor;
+      opacity: 0.5;
+      transform: translateY(-0.15em) rotate(45deg);
+      transition: transform var(--duration-hover) var(--ease-hover), opacity var(--duration-hover) var(--ease-hover);
+    }
+  }
+  &__list-link-body {
+    grid-area: body;
+    font-size: var(--fs-xxs);
+    letter-spacing: 0.1em;
+    color: color-mix(in srgb, var(--color-text), transparent 35%);
+    transition: color var(--duration-hover) var(--ease-hover);
+    @include mixins.pc {
+      font-size: var(--fs-xs);
+    }
+  }
+}
+
+@keyframes top-links-in {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes top-links-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
