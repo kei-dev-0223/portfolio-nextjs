@@ -19,8 +19,8 @@
   --color-icon:           var(--global-gray-50);
 
   /* Spotlight */
-  --spotlight-core: rgba(255, 255, 255, 0.85); /* 固定ライト・中心 */
-  --spotlight-mid:  rgba(255, 255, 255, 0.40); /* 固定ライト・中間 */
+  --spotlight-core: rgba(255, 255, 255, 0.40); /* 固定ライト・中心 */
+  --spotlight-mid:  rgba(255, 255, 255, 0.15); /* 固定ライト・中間 */
   --spotlight-soft: rgba(26, 28, 32, 0.8); /* マウス追従ライト 背景側の色を重ねてグリッドを消す */
 
   /* PageTransition */

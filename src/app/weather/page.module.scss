@@ -288,7 +288,7 @@
     margin-top: 40px;
     font-size: var(--fs-xxs);
     line-height: 1.9;
-    color: rgba(0, 0, 0, 0.5);
+    color: color-mix(in srgb, var(--color-text), transparent 35%);
     a {
       text-decoration: underline;
       transition: opacity var(--duration-hover) var(--ease-hover);
@@ -302,19 +302,19 @@
 
   &__error {
     margin-top: 8px;
-    border-left: 2px solid rgba(0, 0, 0, 0.5);
+    border-left: 2px solid color-mix(in srgb, var(--color-border), transparent 50%);
     padding-left: 16px;
 
     &-en {
       font-size: var(--fs-sm);
       letter-spacing: 0.15em;
-      color: rgba(0, 0, 0, 0.5);
+      color: color-mix(in srgb, var(--color-text), transparent 35%);
       margin-bottom: 4px;
     }
 
     &-jp {
       font-size: var(--fs-sm);
-      color: rgba(0, 0, 0, 0.75);
+      color: color-mix(in srgb, var(--color-text), transparent 15%);
       line-height: 1.6;
     }
   }
