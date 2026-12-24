@@ -23,8 +23,7 @@
     left: 40px;
     bottom: 24px;
   }
-  //横向きスマホ対策
-  @media (max-height: 539.98px) {
+  @include mixins.landscape {
     display: none;
   }
   &__list {

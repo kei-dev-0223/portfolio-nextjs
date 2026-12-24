@@ -14,8 +14,7 @@
   @include mixins.sp {
     mask-image: linear-gradient(to top, transparent 224px, #000 256px);
   }
-  //横向きスマホ対策
-  @media (max-height: 539.98px) {
+  @include mixins.landscape {
     mask-image: none;
   }
   &__in {
