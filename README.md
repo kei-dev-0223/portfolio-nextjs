@@ -77,12 +77,13 @@ public/
 src/
 ├─ app/                     App Router。フォルダ構成がそのまま URL になる
 │  ├─ (home)/               括弧付き = Route Group。URL には含まれない
-│  │  └─ Hero/              このページでしか使わない部品
+│  │  ├─ Hero/              メインビジュアル
+│  │  └─ TopLinks/          各ページへの入口
 │  ├─ about/
 │  ├─ site-architecture/    サイト設計の解説ページ
 │  ├─ components/           コンポーネントカタログ
 │  ├─ weather/              天気API を使うページ
-│  │  ├─ WeatherAnimation/  天気イラスト（このページでしか使わない部品）
+│  │  ├─ WeatherAnimation/  天気イラスト
 │  │  └─ _lib/              このページ専用の関数
 │  │                        useWeather / weatherApi / weatherUtils
 │  ├─ layout.tsx            全ページ共通のレイアウト
@@ -91,7 +92,7 @@ src/
 │  ├─ layout/               全ページ共通の枠を構成する要素
 │  │                        Header / Footer / BackgroundLayer / PageTransition
 │  │                        Header/ThemeSwitcher/ はHeaderからのみ使うため配下に置く
-│  └─ ui/                   ページ内で呼び出す部品（11個）
+│  └─ ui/                   ページ内で呼び出す部品
 └─ styles/
    ├─ _variables.scss       メディアクエリで使う値のみ（境界値・コンテンツ幅）
    ├─ _mixins.scss          mixins.pc / mixins.sp
