@@ -12,6 +12,13 @@
   }
 }
 
+// 横向きのスマホなど、高さが足りない画面用
+@mixin landscape {
+  @media (max-height: vars.$bp-landscape-max) {
+    @content;
+  }
+}
+
 // ヘッダーのナビ専用。レイアウトの切り替え（pc / sp）とは別の閾値を使う
 @mixin nav-pc {
   @media (min-width: vars.$bp-nav-min) {

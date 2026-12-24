@@ -95,7 +95,7 @@ src/
 │  └─ ui/                   ページ内で呼び出す部品
 └─ styles/
    ├─ _variables.scss       メディアクエリで使う値のみ（境界値・コンテンツ幅）
-   ├─ _mixins.scss          mixins.pc / mixins.sp
+   ├─ _mixins.scss          メディアクエリの mixin（pc / sp など）
    ├─ _reset.scss
    ├─ _base.scss
    ├─ _theme.scss           ダークテーマでのトークン上書き
