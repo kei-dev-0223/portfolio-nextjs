@@ -51,9 +51,10 @@ function Modal({trigger,content,className,id} : ModalProps){
   //開いたら閉じるボタンへ、閉じたら開くボタンへフォーカスを移動
   useEffect(() => {
     if(isOpen){
+      const triggerElement = triggerRef.current;
       closeRef.current?.focus();
       return () => {
-        triggerRef.current?.focus();
+        triggerElement?.focus();
       };
     }
   },[isOpen]);
