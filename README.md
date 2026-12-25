@@ -35,6 +35,7 @@ npm ci
 ```bash
 npm run dev      # 開発サーバー（http://localhost:3000）
 npm run build    # 本番ビルド。out/ に静的ファイルを出力
+npm run lint     # ESLint でコードを確認
 ```
 
 静的出力の構成のため `npm start`（Node.js サーバーの起動）は使いません。ビルドした `out/` をそのまま配信します。
@@ -206,6 +207,6 @@ components/layout/Header/ThemeSwitcher/  Header.tsx のみが使う
 
 ## 既知の課題
 
-- ESLint / Prettier 未導入
+- Prettier 未導入
 - 自動テストなし。導入するなら weatherApi.ts の型ガードから
 - `key={index}` を使っている箇所がある（並び替えのない静的データのみ。週間予報など可変の箇所は `key={date}` を使用）
