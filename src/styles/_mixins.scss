@@ -12,6 +12,13 @@
   }
 }
 
+// 本文の横に余白がある、広いPC用
+@mixin wide {
+  @media (min-width: vars.$bp-wide-min) {
+    @content;
+  }
+}
+
 // 横向きのスマホなど、高さが足りない画面用
 @mixin landscape {
   @media (max-height: vars.$bp-landscape-max) {
