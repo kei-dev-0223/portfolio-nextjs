@@ -155,7 +155,7 @@ export default function SiteArchitecture() {
           メディアクエリを直接書かないことで、境界値の変更が一箇所で完結します。
         </Text>
         <Text className="u-mt-16" variant="small">
-          ヘッダーのナビと横向きのスマホには、専用のブレークポイントを用意しています。
+          ヘッダーのナビ・横向きのスマホ・広いPCには、専用のブレークポイントを用意しています。
         </Text>
       </section>
 

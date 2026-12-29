@@ -7,6 +7,7 @@ $body-min-width: $content-width + $gutter-pc * 2; // 1000px：これ以下は横
 $bp-sp-max: 767.98px; // ブラウザにより、767pxが反映されないことが稀にあるため
 $bp-pc-min: 768px;
 $bp-landscape-max: 539.98px; // 画面の高さ。横向きのスマホを判定する
+$bp-wide-min: $content-width + ($gutter-pc * 2 + 100px) * 2; // 1240px：本文の横に、目次（約100px）を置ける幅
 
 // Breakpoints（ヘッダーナビ専用 ヘッダーの項目数増幅を考慮し設定。）
 $bp-nav-min: $body-min-width;          // 1000px：これ以上は、ヘッダーはPC表示

@@ -14,6 +14,7 @@ import Accordion from "@/components/ui/Accordion/Accordion";
 import Modal from "@/components/ui/Modal/Modal";
 import Card from "@/components/ui/Card/Card";
 import Timeline from "@/components/ui/Timeline/Timeline";
+import TableOfContents from "@/components/ui/TableOfContents/TableOfContents";
 
 //スタイル
 import layout from "@/styles/layout.module.scss";
@@ -51,6 +52,25 @@ export default function Components() {
           画面右下（SP幅ではメニュー内）のテーマ切り替えと、ブラウザ幅の変更を併せてご確認ください。
         </Text>
       </div>
+
+      <TableOfContents
+        className="u-mt-44"
+        items={[
+          { href: "#heading", head: "HEADING" },
+          { href: "#text", head: "TEXT" },
+          { href: "#list", head: "LIST" },
+          { href: "#table", head: "TABLE" },
+          { href: "#timeline", head: "TIMELINE" },
+          { href: "#button", head: "BUTTON" },
+          { href: "#tab", head: "TAB" },
+          { href: "#accordion", head: "ACCORDION" },
+          { href: "#modal", head: "MODAL" },
+          { href: "#card", head: "CARD" },
+          { href: "#table-of-contents", head: "TABLE OF CONTENTS" },
+          { href: "#codeblock", head: "CODEBLOCK" },
+          { href: "#page-hero", head: "PAGEHERO" },
+        ]}
+      />
 
       {/* ══════════ テキスト系 ══════════ */}
       <section className="u-mt-68-sp u-mt-88-pc">
@@ -459,6 +479,26 @@ export default function Components() {
       </section>
 
       {/* ══════════ ページ構造 ══════════ */}
+      <section className="u-mt-68-sp u-mt-88-pc">
+        <Heading
+          title="TABLE OF CONTENTS"
+          lead="目次"
+          id="table-of-contents"
+        />
+        <Text className="u-mt-24">
+          押すと、ページ内の各見出しへ移動できる目次です。スクロールに合わせて、今いる場所の色が切り替わります。<br />
+          実物は、PC版では画面横幅が広い場合のみ、画面右側に追従します。SPでは追従はせず、記述した任意の箇所に設置されます。
+        </Text>
+        <CodeBlock className="u-mt-24">
+        {`<TableOfContents
+          items={[
+            { href: "#heading", head: "HEADING" },
+            { href: "#text", head: "TEXT" },
+          ]}
+        />`}
+        </CodeBlock>
+      </section>
+
       <section className="u-mt-68-sp u-mt-88-pc">
         <Heading
           title="CODEBLOCK"

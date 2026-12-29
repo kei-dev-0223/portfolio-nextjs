@@ -1,0 +1,52 @@
+@use "@/styles/variables" as vars;
+@use "@/styles/mixins" as mixins;
+
+.table-of-contents {
+  @include mixins.wide {
+    position: fixed;
+    top: var(--header-height);
+    bottom: 80px;
+    left: calc(50% + #{vars.$content-width * 0.5 + vars.$gutter-pc});
+    display: flex;
+    overflow-y: auto;
+  }
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 16px;
+    padding: 8px 0;
+    border: solid var(--color-border-muted);
+    border-width: 1px 0;
+    @include mixins.pc {
+      grid-template-columns: repeat(6, 1fr);
+    }
+    @include mixins.wide {
+      display: block;
+      margin: auto 0;
+      padding: 0 0 0 12px;
+      border-width: 0 0 0 1px;
+    }
+  }
+  &__list-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    color: color-mix(in srgb, var(--color-text), transparent 35%);
+    transition: color var(--duration-hover) var(--ease-hover);
+    @include mixins.wide {
+      min-height: 28px;
+    }
+    &:active,
+    &:focus-visible,
+    &--active {
+      color: var(--color-text-accent);
+    }
+    @include mixins.pc {
+      &:hover {
+        color: var(--color-text-accent);
+      }
+    }
+  }
+}
