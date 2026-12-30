@@ -30,7 +30,7 @@ export default function About() {
           </Text>
 
           <List
-            className="u-mt-24 u-fs-sm"
+            className="u-mt-24"
             variant="dot"
             items={[
               "専門領域：大型サイトの設計、FLOCSSを用いたCSS設計",
@@ -74,7 +74,7 @@ export default function About() {
         </Text>
 
         <List
-          className="u-mt-24 u-fs-sm"
+          className="u-mt-24"
           variant="dot"
           items={[
             "React / Next.jsを用いたコンポーネント指向の開発",
